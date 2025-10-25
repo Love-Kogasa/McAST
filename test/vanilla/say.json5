@@ -1,0 +1,11 @@
+{
+  type: "MODULE",
+  module: "say_wat",
+  body: [
+    { type: "command", content: "say Hello！" },
+    { type: "code", body: [
+      { type: "command", content: "say END EXECUTION" },
+      { type: "comment", content: "An comment" } 
+    ]}
+  ]
+}
